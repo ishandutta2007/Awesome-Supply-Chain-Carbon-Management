@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09141f" />
+      <stop offset="50%" stop-color="#0c232e" />
+      <stop offset="100%" stop-color="#041b18" />
+    </linearGradient>
+
+    <!-- Accent Gradients -->
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#E2FBE8" />
+      <stop offset="100%" stop-color="#6EE7B7" />
+    </linearGradient>
+
+    <!-- Filter Glow -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <style>
+    @keyframes pulse {
+      0% { r: 6px; opacity: 0.7; }
+      50% { r: 10px; opacity: 1; filter: drop-shadow(0 0 12px #34D399); }
+      100% { r: 6px; opacity: 0.7; }
+    }
+    @keyframes flowLine {
+      0% { stroke-dashoffset: 200; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes floatOrb {
+      0%, 100% { transform: translateY(0px) scale(1); opacity: 0.3; }
+      50% { transform: translateY(-15px) scale(1.1); opacity: 0.6; }
+    }
+    @keyframes shimmer {
+      0% { opacity: 0.8; }
+      50% { opacity: 1; filter: drop-shadow(0 0 20px rgba(52, 211, 153, 0.6)); }
+      100% { opacity: 0.8; }
+    }
+
+    .bg-node { animation: pulse 3s infinite ease-in-out; }
+    .flow-path { stroke-dasharray: 12, 12; animation: flowLine 5s linear infinite; }
+    .flow-fast { stroke-dasharray: 8, 8; animation: flowLine 3s linear infinite; }
+    .glow-orb { animation: floatOrb 6s ease-in-out infinite; }
+    .title-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 800; }
+    .sub-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 400; }
+    .tag-badge { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-weight: 600; font-size: 13px; }
+  </style>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid Lines -->
+  <g opacity="0.07" stroke="#34D399" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="150" y1="0" x2="150" y2="360" />
+    <line x1="300" y1="0" x2="300" y2="360" />
+    <line x1="450" y1="0" x2="450" y2="360" />
+    <line x1="600" y1="0" x2="600" y2="360" />
+    <line x1="750" y1="0" x2="750" y2="360" />
+    <line x1="900" y1="0" x2="900" y2="360" />
+    <line x1="1050" y1="0" x2="1050" y2="360" />
+  </g>
+
+  <!-- Ambient Glow Orbs -->
+  <circle cx="1050" cy="100" r="140" fill="#10B981" filter="url(#glow)" class="glow-orb" />
+  <circle cx="150" cy="280" r="100" fill="#047857" filter="url(#glow)" class="glow-orb" style="animation-delay: -3s;" />
+
+  <!-- Animated Supply Chain Network Map Lines (Right Side) -->
+  <g transform="translate(70, 0)">
+    <!-- Supply Chain Tier Connecting Paths -->
+    <path d="M 720 180 Q 820 90 920 120 T 1060 80" fill="none" stroke="#10B981" stroke-width="2.5" class="flow-path" opacity="0.8" />
+    <path d="M 720 180 Q 840 220 950 200 T 1070 270" fill="none" stroke="#34D399" stroke-width="2" class="flow-fast" opacity="0.7" />
+    <path d="M 920 120 Q 980 180 1070 270" fill="none" stroke="#059669" stroke-width="1.5" class="flow-path" opacity="0.6" />
+    <path d="M 780 280 Q 860 250 950 200" fill="none" stroke="#6EE7B7" stroke-width="1.5" class="flow-fast" opacity="0.6" />
+    <path d="M 780 90 Q 850 140 920 120" fill="none" stroke="#34D399" stroke-width="1.5" class="flow-path" opacity="0.5" />
+
+    <!-- Supply Chain Network Nodes -->
+    <circle cx="720" cy="180" r="12" fill="#047857" stroke="#34D399" stroke-width="3" filter="url(#softGlow)" />
+    <circle cx="720" cy="180" r="6" fill="#A7F3D0" class="bg-node" />
+    <text x="720" y="210" fill="#A7F3D0" font-size="11" font-family="sans-serif" font-weight="bold" text-anchor="middle">Enterprise HQ</text>
+
+    <!-- Tier 1 Suppliers -->
+    <circle cx="920" cy="120" r="9" fill="#065F46" stroke="#34D399" stroke-width="2.5" />
+    <circle cx="920" cy="120" r="4.5" fill="#34D399" class="bg-node" style="animation-delay: -1s;" />
+    <text x="920" y="145" fill="#6EE7B7" font-size="10" font-family="sans-serif" text-anchor="middle">Tier 1 Suppliers</text>
+
+    <circle cx="950" cy="200" r="9" fill="#065F46" stroke="#10B981" stroke-width="2.5" />
+    <circle cx="950" cy="200" r="4.5" fill="#10B981" class="bg-node" style="animation-delay: -2s;" />
+    <text x="950" y="225" fill="#6EE7B7" font-size="10" font-family="sans-serif" text-anchor="middle">Logistics &amp; Transport</text>
+
+    <!-- Tier 2 / Upstream Nodes -->
+    <circle cx="1060" cy="80" r="7" fill="#047857" stroke="#6EE7B7" stroke-width="2" />
+    <circle cx="1060" cy="80" r="3" fill="#A7F3D0" class="bg-node" style="animation-delay: -0.5s;" />
+    <text x="1060" y="103" fill="#99F6E4" font-size="9" font-family="sans-serif" text-anchor="middle">Raw Materials</text>
+
+    <circle cx="1070" cy="270" r="7" fill="#047857" stroke="#6EE7B7" stroke-width="2" />
+    <circle cx="1070" cy="270" r="3" fill="#A7F3D0" class="bg-node" style="animation-delay: -1.5s;" />
+    <text x="1070" y="293" fill="#99F6E4" font-size="9" font-family="sans-serif" text-anchor="middle">Tier 2 Supplier</text>
+
+    <circle cx="780" cy="90" r="6" fill="#065F46" stroke="#34D399" stroke-width="1.5" />
+    <circle cx="780" cy="280" r="6" fill="#065F46" stroke="#34D399" stroke-width="1.5" />
+  </g>
+
+  <!-- Left Side Content: Brand & Typography -->
+  <g transform="translate(60, 45)">
+    <!-- Category Badge -->
+    <rect x="0" y="0" width="260" height="28" rx="14" fill="#064E3B" stroke="#059669" stroke-width="1" />
+    <circle cx="14" cy="14" r="5" fill="#34D399" class="bg-node" />
+    <text x="28" y="19" fill="#A7F3D0" class="tag-badge" letter-spacing="1">CURATED CLIMATE ECOSYSTEM</text>
+
+    <!-- Main Title -->
+    <text x="0" y="75" fill="url(#textGrad)" class="title-text" font-size="34" letter-spacing="-0.5">Awesome Supply Chain</text>
+    <text x="0" y="118" fill="url(#textGrad)" class="title-text" font-size="34" letter-spacing="-0.5">Carbon Management</text>
+
+    <!-- Subtitle / Tagline -->
+    <text x="0" y="155" fill="#94A3B8" class="sub-text" font-size="15">
+      Comprehensive Directory of SaaS Platforms &amp; Open-Source Tools
+    </text>
+    <text x="0" y="178" fill="#6EE7B7" class="sub-text" font-size="14" font-weight="600">
+      Scope 3 • Supplier Decarbonization • Product Carbon Footprints (PCF) • LCA
+    </text>
+
+    <!-- Capability Tags / Pills -->
+    <g transform="translate(0, 210)">
+      <rect x="0" y="0" width="135" height="28" rx="6" fill="#0f2b2c" stroke="#10B981" stroke-width="1" />
+      <text x="67" y="18" fill="#E2FBE8" font-size="12" font-family="sans-serif" font-weight="600" text-anchor="middle">Scope 3 Cat 1-15</text>
+
+      <rect x="145" y="0" width="115" height="28" rx="6" fill="#0f2b2c" stroke="#10B981" stroke-width="1" />
+      <text x="202" y="18" fill="#E2FBE8" font-size="12" font-family="sans-serif" font-weight="600" text-anchor="middle">Product LCA</text>
+
+      <rect x="270" y="0" width="155" height="28" rx="6" fill="#0f2b2c" stroke="#10B981" stroke-width="1" />
+      <text x="347" y="18" fill="#E2FBE8" font-size="12" font-family="sans-serif" font-weight="600" text-anchor="middle">Supplier Portals</text>
+
+      <rect x="435" y="0" width="145" height="28" rx="6" fill="#0f2b2c" stroke="#10B981" stroke-width="1" />
+      <text x="507" y="18" fill="#E2FBE8" font-size="12" font-family="sans-serif" font-weight="600" text-anchor="middle">CSRD &amp; CBAM</text>
+    </g>
+  </g>
+
+  <!-- Border Highlight -->
+  <rect x="1" y="1" width="1198" height="358" rx="15" fill="none" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.5" />
+</svg>
