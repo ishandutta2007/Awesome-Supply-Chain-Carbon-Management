@@ -28,7 +28,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-products)
+- [SaaS/Hosted Platforms](#saashosted-platforms)
 
 - [Open-Source GitHub Projects](#open-source-github-projects)
 
@@ -40,63 +40,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[Emitwise](https://emitwise.com/)**  
-
-  Supply-chain and operational carbon accounting platform focused on Scope 1/2/3 measurement, supplier engagement, and decarbonization for manufacturing and logistics-heavy companies.
-
-
-
-- **[Watershed](https://watershed.com/)**  
-
-  Enterprise climate platform strong in full-inventory carbon accounting, high-quality emission-factor libraries, reporting, and supply-chain emissions visibility.
-
-
-
-- **[Normative](https://normative.io/)**  
-
-  Carbon accounting platform with robust Scope 3 capabilities, spend-based and hybrid methodologies, and tools for continuous measurement and reduction.
-
-
-
-- **[Persefoni](https://www.persefoni.com/)**  
-
-  Climate management and carbon accounting platform emphasizing financial-grade emissions data, audit readiness, and strong support for financed emissions and corporate inventories.
-
-
-
-- **[Sweep](https://www.sweep.net/)**  
-
-  Carbon and ESG platform helping companies collect, calculate, and act on emissions data across operations and supply chains.
-
-
-
-- **[CarbonChain](https://www.carbonchain.io/)**  
-
-  Commodity and supply-chain focused carbon accounting platform with particular strength in tracing emissions through complex material and trade flows.
-
-
-
-- **[Greenly](https://greenly.earth/)**  
-
-  Carbon accounting and climate platform offering accessible Scope 1/2/3 measurement, reporting, and reduction tools for mid-market and larger organizations.
-
-
-
-- **[SourceMap](https://www.sourcemap.com/)**  
-
-  Supply-chain mapping and transparency platform that supports carbon and sustainability data collection across multi-tier supplier networks.
-
-
-
-- **[Assent](https://www.assent.com/)**  
-
-  Supply-chain sustainability and compliance platform covering product and supplier data, including environmental and carbon-related requirements.
-
-
-
-- **[Sphera](https://sphera.com/)**  
-
-  Enterprise sustainability, EHS, and LCA platform with deep capabilities for product carbon footprints, industrial supply chains, and life-cycle assessment databases.
+| Platform | Description & Focus | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Emitwise](https://emitwise.com/)** | Supply-chain and operational carbon accounting platform focused on Scope 1/2/3 measurement, supplier engagement, and decarbonization for manufacturing and logistics-heavy companies. (Integrated into Green Project Technologies) | ~$15,000 – $25,000/year (enterprise tier based on supplier volume; legacy entry packages from ~$3,000/year) | Free forever carbon measurement tools via SME Climate Hub partnership (up to 500 employees); 14-day guided sandbox demo on request |
+| **[Watershed](https://watershed.com/)** | Enterprise climate platform strong in full-inventory carbon accounting, high-quality emission-factor libraries, reporting, and supply-chain emissions visibility. | ~$37,000 – $50,000/year for core platform subscription (implementation fees typically $10,000–$50,000 extra) | 14-day guided proof-of-concept (PoC) pilot and custom sandbox demo upon sales qualification |
+| **[Normative](https://normative.io/)** | Carbon accounting platform with robust Scope 3 capabilities, spend-based and hybrid methodologies, and tools for continuous measurement and reduction. | ~€3,000 – €5,000/year for starter SME tier; enterprise compliance tiers start from ~€15,000+/year | **Free forever** Business Carbon Calculator via SME Climate Hub (<50 employees, <€10M revenue, Scope 1–3 baseline); 14-day pilot for enterprise suite |
+| **[Persefoni](https://www.persefoni.com/)** | Climate management and carbon accounting platform emphasizing financial-grade emissions data, audit readiness, and strong support for financed emissions and corporate inventories. | **Free** (Persefoni Pro tier); Persefoni Advanced / Enterprise starts at ~$40,000 – $55,000/year | **Free forever** on Persefoni Pro (unlimited users, full self-guided Scope 1, 2, and 3 baseline calculation, standard GHG disclosures) |
+| **[Sweep](https://www.sweep.net/)** | Carbon and ESG platform helping companies collect, calculate, and act on emissions data across operations and supply chains. | ~$250/month (~$3,000/year) for Starter tier; Growth tier starts at ~$850/month (~$10,200/year) | 14-day interactive sandbox trial with sample Scope 1–3 emissions dataset upon consultation |
+| **[CarbonChain](https://www.carbonchain.io/)** | Commodity and supply-chain focused carbon accounting platform with particular strength in tracing emissions through complex material and trade flows. | ~$12,000 – $20,000/year starting module (e.g., CBAM / commodity supply chain tracking) | 14-day free trial for EU CBAM reporting & scenario modeling module; free corporate carbon footprint calculator |
+| **[Greenly](https://greenly.earth/)** | Carbon accounting and climate platform offering accessible Scope 1/2/3 measurement, reporting, and reduction tools for mid-market and larger organizations. | ~$3,800/year (~€3,500/year) for GHG Assessment/Compliance starter tier (scales to $18,900+/year for Climate Hero/CSRD) | Free forever standalone carbon footprint calculators & CSRD readiness checker; 14-day guided interactive trial |
+| **[SourceMap](https://www.sourcemap.com/)** | Supply-chain mapping and transparency platform that supports carbon and sustainability data collection across multi-tier supplier networks. | ~$25,000 – $35,000/year starting annual contract based on supplier volume and tier depth | Free forever supplier portal for invited vendors; 14-day evaluation / PoC pilot on request for enterprise buyers |
+| **[Assent](https://www.assent.com/)** | Supply-chain sustainability and compliance platform covering product and supplier data, including environmental and carbon-related requirements. | ~$15,000 – $30,000/year based on supplier network size and active regulatory modules (REACH, PFAS, Scope 3) | Free forever supplier portal for vendors to upload compliance records; 14-day interactive guided product tour |
+| **[Sphera](https://sphera.com/)** | Enterprise sustainability, EHS, and LCA platform with deep capabilities for product carbon footprints, industrial supply chains, and life-cycle assessment databases. | ~£30,000 / ~$38,000/year for enterprise carbon & LCA modules; academic packages from ~$1,000/year | **45-day free trial** for LCA for Experts (GaBi) professional edition; free licenses for non-OECD PhD researchers and university students |
 
 
 
